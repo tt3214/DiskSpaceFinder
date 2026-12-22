@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DiskSpaceFinder</AssemblyName>
+    <RootNamespace>DiskSpaceFinder</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Disk Space Finder</Product>
+    <Description>Shows which folders and files are using the most space on a drive. Read-only.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
