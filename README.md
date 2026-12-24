@@ -41,10 +41,12 @@ Made-up sample results (`WUH_SAMPLE=1`), so no real folder names appear.
 
 ## Repository layout
 - `source/`: the app. `tests/`: dependency-free test runner. `docs/`: testing notes. `assets/`: icon and screenshots.
-- `shared/`: the window, theme and button code that every Windows Utility Hub tool compiles into its exe (an identical copy is in each tool's repository).
+- `shared/`: the window, theme and button code that every NeatExe tool compiles into its exe (an identical copy is in each tool's repository).
 
 ## More free Windows tools
-Part of **Windows Utility Hub**: see the [full list of tools](https://github.com/tt3214/windows-utility-hub), each open source with checksummed releases.
+Part of **[NeatExe](https://neatexe.com)**, a collection of free, portable Windows tools. See the [full list of tools](https://github.com/tt3214/windows-utility-hub), each open source with checksummed releases.
+
+Tool page with download and checksum: https://neatexe.com/tools/disk-space-finder
 
 ## Licence
 [MIT](LICENSE).
